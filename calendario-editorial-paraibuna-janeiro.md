@@ -2,80 +2,85 @@
 
 ## Premissa
 
-Este não é um perfil estreando. A Paraibuna tem 60 anos, programas consolidados (EmbalandO Bem, Portas Abertas, DesEnvolver) e um acervo de conteúdo já publicado no site e no Instagram. A lógica deste mês é **reaproveitar o que já existe sob ângulos, tons e formatos diferentes** — não produzir tudo do zero, e não repetir o que já foi dito do mesmo jeito.
+A Paraibuna não está estreando: tem mais de 60 anos (fundada em 1962), está entre as dez maiores fabricantes de papéis para embalagem e papelão ondulado do país, e já publica com frequência. Olhando o conteúdo recente, o padrão é **data comemorativa + card institucional** (Novembro Azul, Consciência Negra, Dia da PCD, dias de segurança). Esse padrão cumpre tabela, mas rende pouco: é previsível e fala pouco de gente de verdade.
 
-Cadência: **3 posts por semana**. Segunda = institucional. Quarta = pessoas. Sexta = produtos e processos (alternando **sacos e sacolas** com **WTL**). Um conteúdo de **PCD** no mês. Ganchos do mês: **virada de ano**, **Janeiro Branco** (saúde mental) e **Dia Mundial da Educação** (24/01).
+A aposta deste mês não é postar mais datas. É **reaproveitar o que já existe sob ângulos, tons e formatos diferentes** — pegar o mesmo tema e contar por história, processo ou pessoa, em vez de mais um card de efeméride.
+
+Cadência: **3 posts por semana**. Segunda = institucional. Quarta = pessoas. Sexta = produtos e processos, alternando **sacos e sacolas** com **WTL (White Top Liner)**. Um conteúdo de **PCD** no mês. Ganchos legítimos de janeiro: **virada de ano**, **Janeiro Branco** (saúde mental) e **Dia Mundial da Educação** (24/01).
+
+## Dados reais para usar nos posts
+
+- Recicla **mais de 200 mil toneladas de aparas por ano**.
+- Produz **mais de 180 mil toneladas de papel por ano**.
+- **Mais de 3.000 empregos** diretos e indiretos.
+- Produtos **100% reciclados e recicláveis**; bobinas com certificação **FSC** (atenção: a linha de **sacos de papel não é certificada FSC** — não prometer selo onde não há).
+- Unidades: **matriz em Sapucaia (RJ)** e **filial em Juiz de Fora (MG)**.
+- Tagline da casa: **"Garantir o futuro reciclando o presente."**
 
 ## Princípios de escrita (LinkedIn corporativo)
 
-Gancho nas duas primeiras linhas, antes do "ver mais" — nada de "nós, da Paraibuna, temos o prazer de". Uma ideia por post. Pessoas na frente do produto, inclusive nos posts de produto: conte o processo e o impacto, não a ficha técnica. Link sempre no primeiro comentário, nunca no corpo. CTA no fim. Tom humano e específico; frase curta. Nos posts de pessoas, quem aparece e assina é a pessoa, não "a empresa".
+Gancho nas duas primeiras linhas, antes do "ver mais" — nada de "nós, da Paraibuna, temos o prazer de". Uma ideia por post. Pessoas na frente do produto, inclusive nos posts de produto. Link sempre no primeiro comentário. CTA no fim. Frase curta, tom humano e específico. Nos posts de pessoas, quem aparece e assina é a pessoa, não "a empresa".
 
 ## As 5 lentes de reaproveitamento
 
-Para pegar um conteúdo que já existe e falar de novo sem repetir, passe o mesmo material por uma destas lentes:
-
-1. **Bastidor / processo** — o que já foi mostrado como produto pronto vira "como isso é feito".
-2. **POV do cliente** — em vez da empresa falando do produto, o cliente contando o que resolveu.
-3. **Dado / número** — transformar uma afirmação ("somos sustentáveis") em um número verificável.
-4. **Mito vs. verdade** — quebrar uma objeção comum (ex.: "papel não aguenta").
-5. **Pessoa por trás** — o produto ou o processo contado por quem o faz.
+Para falar de novo sem repetir, passe o tema por uma destas lentes: **bastidor/processo** (o produto pronto vira "como é feito"), **POV do cliente** (a marca/cliente conta o que resolveu), **dado/número** (uma afirmação vira número verificável), **mito vs. verdade** (quebra uma objeção) e **pessoa por trás** (o produto contado por quem o faz).
 
 ---
 
 ## Semana 1
 
-**Sexta, 01/01 — Institucional (virada de ano).** O dia é feriado; produto aqui soa surdo e rende pouco alcance. Troquei por um post de virada, tom baixo e humano. Ângulo: em vez de "metas 2027", um agradecimento concreto ligado ao core do negócio — cada resíduo de papel que voltou para a linha em 2026. Gancho possível: "Antes de falar do que vem, um número de 2026: [X] toneladas de papel que não viraram lixo — viraram embalagem de novo." Reaproveitar: qualquer material institucional de ESG/reciclagem já publicado, sob a lente **dado/número**. CTA: "Que o nosso 2027 recicle ainda mais." *(Preencher o número real de reciclagem.)*
+**Sexta, 01/01 — Institucional (virada de ano).** Feriado; produto aqui soa surdo e rende pouco. Post de virada, tom baixo, com número real em vez de clichê de metas. Gancho: "Em 2026, mais de 200 mil toneladas de papel não viraram lixo — voltaram pra linha. É assim que a gente entende recomeço." Lente **dado/número**. CTA leve: "Que 2027 recicle ainda mais." Fecha com a tagline.
 
-**Segunda, 04/01 — Institucional (abertura do ano).** Primeiro dia útil. Define o tom do ano em torno do pilar que é verdade na empresa: economia circular. Ângulo provocativo, não institucional-padrão. Gancho: "Reciclar não é o fim da linha. Para a gente, é o começo dela." Desenvolver em 3 linhas o que significa fechar o ciclo do papel na prática. Reaproveitar: página "sobre"/ESG do site, sob a lente **mito vs. verdade** (a embalagem como começo, não descarte).
+**Segunda, 04/01 — Institucional (abertura do ano / economia circular).** Primeiro dia útil, define o tom. Ângulo provocativo em cima do pilar real deles. Gancho: "Reciclar não é o fim da linha. Para a gente, são 180 mil toneladas de papel por ano que começam de novo." Lente **mito vs. verdade** (a embalagem como começo, não descarte).
 
-**Quarta, 06/01 — Pessoas (Janeiro Branco + DesEnvolver).** Abre o arco de saúde mental do mês. Ângulo que foge do clichê de campanha: ligar saúde mental a um programa real deles, o DesEnvolver (autoconhecimento e carreira). Gancho: "Saúde mental não é pauta de RH. É pauta de gente — e começa por olhar pra dentro." Contar em uma frase o que o DesEnvolver faz. Reaproveitar: qualquer post antigo sobre o DesEnvolver, sob a lente **pessoa por trás** (um colaborador falando do que mudou).
+**Quarta, 06/01 — Pessoas (Janeiro Branco).** Abre o arco de saúde mental. Fuja do card de campanha: amarre ao valor que a empresa já pratica ("Respeite a vida") e à forte cultura de segurança do trabalho dela — mas puxando do físico para o emocional. Gancho: "A gente fala muito de segurança no chão de fábrica. Janeiro Branco é lembrar que segurança também é o que não se vê." Lente **pessoa por trás** (uma fala real de um colaborador, se possível). *(Reaproveitar/quebrar a fórmula dos posts de efeméride que vocês já fazem.)*
 
 ---
 
 ## Semana 2
 
-**Sexta, 08/01 — Produto: sacos e sacolas (papel).** Primeiro dos dois posts de produto do mês nessa linha. Em vez de foto de catálogo, lente **mito vs. verdade**: a objeção clássica de que papel não tem resistência. Gancho: "'Papel não aguenta.' Aguenta — e a gente mostra o teste." Reaproveitar: foto ou vídeo de produto que já rodou, recortado como demonstração de resistência/processo. CTA: convite para marcar quem ainda acha que sacola de papel rasga.
+**Sexta, 08/01 — Produto: sacos e sacolas de papel (delivery/varejo).** Primeiro dos dois posts da linha. A página vende "versatilidade, resistência e praticidade" para delivery e varejo — então lente **mito vs. verdade** sobre a objeção clássica. Gancho: "'Papel não aguenta delivery.' Aguenta — e a gente mostra o teste." CTA: marcar quem ainda tem medo de sacola de papel. *(Lembrete comercial: pedido mínimo de 10.000 un/tamanho — útil no primeiro comentário, não no corpo.)*
 
-**Segunda, 11/01 — Institucional (reciclagem / economia circular na prática).** Complementa o 04/01, mas com a lente **bastidor/processo**: mostrar a planta, a esteira, o resíduo virando matéria-prima. Gancho: "Da bobina ao caminhão: siga o caminho de um resíduo de papel dentro da Paraibuna." Reaproveitar: material técnico/industrial já existente, reeditado com tom de "tour".
+**Segunda, 11/01 — Institucional (reciclagem na prática).** Complementa o 04/01 com a lente **bastidor/processo**: a apara que chega virando papel de novo, e o programa de coleta seletiva. Gancho: "Siga uma apara de papelão dentro da Paraibuna — do caminhão à bobina nova." Reaproveitar material industrial/técnico que já existe, reeditado em tom de "tour".
 
-**Quarta, 13/01 — Pessoas (gente que faz).** Colaborador em destaque. Ângulo humano, primeira pessoa. Gancho: "Há [X] anos, [nome] faz parte do que sai daqui. Hoje é ele quem conta." Reaproveitar: se houver série antiga de colaboradores, retomar com novo rosto. *(Preencher: 1 pessoa real, tempo de casa, foto, uma fala dela.)*
+**Quarta, 13/01 — Pessoas (gente que faz).** Colaborador em destaque, primeira pessoa. Em vez do post de "Dia do Técnico de Segurança" genérico que vocês fazem, humanize: uma pessoa, um rosto, uma fala. Gancho: "Há [X] anos, é [nome] quem garante que todo mundo volte pra casa inteiro. Hoje é ele quem conta." Lente **pessoa por trás**. *(Preencher: 1 pessoa real, tempo de casa, foto, uma fala dela.)*
 
 ---
 
 ## Semana 3
 
-**Sexta, 15/01 — Produto / processo: WTL.** Primeiro dos dois posts de WTL. **[A PREENCHER — eu não sei o que é WTL e não vou inventar.]** Assim que você me disser (linha de produto? processo? filme/laminado técnico?), eu escrevo com a lente **POV do cliente** (que problema a WTL resolve para quem compra) ou **bastidor/processo**. Estrutura pronta: gancho com a dor do cliente → o que a WTL faz diferente → prova (número ou case) → CTA.
+**Sexta, 15/01 — Produto: WTL (White Top Liner).** Primeiro post de WTL. É um **papel duplex** com cobertura de celulose branqueada e base parda, feito para **embalagem que precisa se destacar no ponto de venda** (alvura, impressão de alta qualidade). Público: marcas e convertedores, não consumidor final. Lente **POV do cliente**. Gancho: "Sua embalagem tem 3 segundos na gôndola pra ser escolhida. O White Top Liner existe pra ganhar esses 3 segundos." Desenvolver: alvura e superfície para impressão → destaque no PDV. CTA: orçamento/contato comercial.
 
-**Segunda, 18/01 — Institucional (EmbalandO Bem).** Um dos conteúdos mais fortes que a empresa tem, e provavelmente subaproveitado. Ângulo: não contar "a empresa criou um projeto", e sim a transformação de quem está dentro. Gancho: "Dentro de uma unidade prisional feminina, seis mulheres reescrevem o próprio futuro — embalando o nosso." Reaproveitar: material de imprensa/FIEMG já publicado, recontado em tom editorial, não institucional. CTA: comentário sobre segunda chance no mercado de trabalho.
+**Segunda, 18/01 — Institucional (Embalando Bem – Rumo à Liberdade).** Um dos conteúdos mais fortes da empresa, e hoje usado só como "apelo para marcas comprarem". Vire para a transformação humana. O projeto, em parceria com a Penitenciária José Edson Cavalieri, capacita mulheres privadas de liberdade para produzir **sacos e sacolas de papel**. Gancho: "Seis mulheres aprenderam a fazer sacolas de papel atrás das grades. O que elas estão reconstruindo não cabe numa sacola." Lente **pessoa por trás**. CTA: como marcas podem comprar e apoiar.
 
-**Quarta, 20/01 — Pessoas: PCD / inclusão (o conteúdo de PCD do mês).** **[A PREENCHER — dados reais.]** Não achei programa formal de PCD público, e sem número isso vira retórica. Preciso saber: existe programa/política de contratação de PCD? Quantas pessoas? Alguma acessibilidade na planta? Com isso, o ângulo é **pessoa por trás** (um colaborador PCD contando o dia a dia), nunca a empresa se elogiando. Se não houver programa formal, melhor não postar sobre PCD do que fingir que há — me diga e eu substituo o slot.
+**Quarta, 20/01 — Pessoas: PCD (o conteúdo de PCD do mês).** Agora com lastro real: a empresa mantém **programa permanente de vagas para PCD** em JF e Sapucaia, com currículos aceitos o ano todo. Em vez de repetir o card do Dia da PCD que já foi ao ar, conte por uma pessoa. Gancho: "'Programa de inclusão' é fácil de escrever num banner. Difícil é o primeiro dia de trabalho — e é dele que a gente quer falar." Lente **pessoa por trás** + CTA real: "Vagas inclusivas abertas o ano todo." *(Preencher: 1 colaborador PCD disposto a aparecer; se não houver, manter o foco no programa e no CTA de vagas, sem números que vocês não divulgam.)*
 
 ---
 
 ## Semana 4
 
-**Sexta, 22/01 — Produto: sacos e sacolas (ângulo processo).** Segundo post da linha, lente **bastidor/processo** (diferente do 08/01, que foi mito vs. verdade). Gancho: "Toda sacola que você leva da loja começou como um resíduo. Veja onde." Reaproveitar: imagens de produção já existentes, montadas como "antes e depois" do papel.
+**Sexta, 22/01 — Produto: sacos e sacolas (ângulo processo + impacto).** Segundo post da linha, agora amarrando produto e social: parte das sacolas nasce das mãos das mulheres do Embalando Bem. Lente **bastidor/processo** + história. Gancho: "Essa sacola passou por mais mãos do que você imagina — e por mais histórias também." Diferente do 08/01 (que foi resistência/mito). CTA: conhecer a linha de delivery/varejo.
 
-**Segunda, 25/01 — Institucional: Dia Mundial da Educação (24/01) + Portas Abertas.** O 24 cai no domingo; trouxe a data para a segunda institucional e amarrei ao programa que tem a ver de verdade com educação: o Portas Abertas, que recebe estudantes na fábrica. Ângulo: educação não como data genérica, mas como "a fábrica vira sala de aula". Gancho: "No Dia Mundial da Educação, nossa melhor sala de aula é o chão de fábrica." Reaproveitar: fotos de visitas de estudantes já realizadas, sob a lente **POV de quem visitou**. CTA: convite a escolas/professores interessados. *(Preencher: há agenda de visitas em 2027? dado de quantos estudantes já passaram?)*
+**Segunda, 25/01 — Institucional: Dia Mundial da Educação (24/01) + educação ambiental.** O 24 cai no domingo; trago a data para a segunda institucional. Sem programa escolar próprio, o encaixe real é a **educação ambiental** que vocês já fazem (cartilha do Dia da Água, Quiz de Sustentabilidade, ações de coleta seletiva interna e externa). Gancho: "Reciclar bem se aprende. No Dia Mundial da Educação, nossa aula favorita é sobre o que fazer com o papel depois." Lente **dado/número** (quantas pessoas já passaram pelas ações) ou **bastidor**. *(Preencher: números/materiais da educação ambiental que possam ser mostrados.)*
 
-**Quarta, 27/01 — Pessoas: cultura / DesEnvolver (fecha o Janeiro Branco).** Fecha o arco de saúde mental aberto no 06/01. Ângulo: crescimento de carreira como consequência de bem-estar, não o contrário. Gancho: "Começamos o mês falando de saúde mental. Terminamos mostrando o que ela destrava." Reaproveitar: depoimento interno sobre desenvolvimento, lente **pessoa por trás**.
+**Quarta, 27/01 — Pessoas: diversidade e inclusão como cultura (fecha o Janeiro Branco).** Fecha o arco de bem-estar e conecta com o que já é tema recorrente de vocês (Consciência Negra, Novembro Azul, PCD). Em vez de mais uma efeméride isolada, costure num só fio: o que liga essas pautas é a mesma cultura. Gancho: "Consciência Negra, Novembro Azul, inclusão de PCD, saúde mental. Não são datas soltas — são a mesma pergunta: as pessoas cabem aqui inteiras?" Lente **pessoa por trás**.
 
-**Sexta, 29/01 — Produto / processo: WTL.** Segundo post de WTL. **[A PREENCHER.]** Ângulo diferente do 15/01: se o primeiro for POV do cliente, este é **bastidor/processo** (como a WTL é produzida / o diferencial técnico contado por quem opera). Mesma estrutura de gancho → diferencial → prova → CTA.
+**Sexta, 29/01 — Produto: WTL (ângulo bastidor/técnico).** Segundo post de WTL, lente diferente do 15/01. Agora **bastidor/processo**: como se fabrica um papel duplex com alvura controlada (celulose branqueada na cobertura, base parda) e por que isso importa para quem imprime. Gancho: "Branco não é só branco. Veja por que a alvura do nosso White Top Liner é decisão de engenharia, não de acaso." Público B2B/trade. CTA: amostra/contato comercial.
 
 ---
 
 ## Cobertura das regras
 
-- 3 posts/semana, seg institucional, qua pessoas, sex produto: **ok**.
+- 3 posts/semana; seg institucional, qua pessoas, sex produto: **ok**.
 - 2 posts de sacos e sacolas (08 e 22) + 2 de WTL (15 e 29): **ok**.
-- 1 conteúdo de PCD no mês (20): **ok**, pendente de dados.
-- Datas comemorativas com ligação real: Janeiro Branco (06 e 27) e Dia Mundial da Educação → Portas Abertas (25): **ok**.
-- Virada de ano tratada sem queimar um feriado com post de produto (01): **ok**.
-- Lógica de reaproveitamento embutida em cada post: **ok**.
+- 1 conteúdo de PCD no mês (20), com lastro no programa real: **ok**.
+- Datas comemorativas com ligação real: Janeiro Branco (06 e 27) e Dia Mundial da Educação → educação ambiental (25): **ok**.
+- Virada de ano sem queimar o feriado com post de produto (01): **ok**.
+- Quebra da fórmula "efeméride + card" embutida em cada post: **ok**.
 
-## O que preciso de você para fechar
+## O que ainda preciso de você
 
-1. **O que é WTL** — para escrever os posts de 15 e 29.
-2. **PCD** — existe programa/política formal e números? Se não, substituo o slot de 20/01.
-3. **Acesso ao conteúdo antigo** — como o site (403) e o Instagram (429) me bloqueiam, cole aqui as legendas dos posts que você quer reaproveitar (ou um print da grade), para eu virar o ângulo de verdade em vez de dar só o método.
-4. **Insumos pontuais** marcados como *(preencher)*: número de reciclagem, a pessoa do 13/01, dados do Portas Abertas.
+1. **Pessoas reais** para os posts de 13/01 (colaborador), 20/01 (PCD) e para humanizar o Janeiro Branco — nome, foto e uma fala. Sem gente real, esses posts voltam a ser card genérico.
+2. **Números da educação ambiental** (25/01): quantas pessoas/escolas já passaram pelas ações, materiais que podem ser mostrados.
+3. **Legendas dos posts antigos** do Instagram que você quer reaproveitar — o Instagram me bloqueia (429), então só consigo virar o ângulo dos posts reais se você colar o texto aqui.
+4. Confirmar o **tom** do WTL: falamos com a marca dona do produto (dono da embalagem) ou com o convertedor/gráfica que compra o papel? Mudo a linguagem conforme o alvo.
