@@ -1,86 +1,237 @@
 # Calendário Editorial — LinkedIn Paraibuna Embalagens — Janeiro/2027
+### Posts desenvolvidos (copy pronta para publicar)
 
-## Premissa
+Cada post traz: data, eixo, texto completo (gancho + corpo + CTA), o que vai no 1º comentário e as hashtags. Link sempre no primeiro comentário, nunca no corpo. O que estiver entre `[colchetes]` é a única coisa a preencher — ou porque depende de uma pessoa real (nome, cargo, fala) ou de um dado interno que não está público. Todo o resto é final.
 
-A Paraibuna não está estreando: tem mais de 60 anos (fundada em 1962), está entre as dez maiores fabricantes de papéis para embalagem e papelão ondulado do país, e já publica com frequência. Olhando o conteúdo recente, o padrão é **data comemorativa + card institucional** (Novembro Azul, Consciência Negra, Dia da PCD, dias de segurança). Esse padrão cumpre tabela, mas rende pouco: é previsível e fala pouco de gente de verdade.
-
-A aposta deste mês não é postar mais datas. É **reaproveitar o que já existe sob ângulos, tons e formatos diferentes** — pegar o mesmo tema e contar por história, processo ou pessoa, em vez de mais um card de efeméride.
-
-Cadência: **3 posts por semana**. Segunda = institucional. Quarta = pessoas. Sexta = produtos e processos, alternando **sacos e sacolas** com **WTL (White Top Liner)**. Um conteúdo de **PCD** no mês. Ganchos legítimos de janeiro: **virada de ano**, **Janeiro Branco** (saúde mental) e **Dia Mundial da Educação** (24/01).
-
-## Dados reais para usar nos posts
-
-- Recicla **mais de 200 mil toneladas de aparas por ano**.
-- Produz **mais de 180 mil toneladas de papel por ano**.
-- **Mais de 3.000 empregos** diretos e indiretos.
-- Produtos **100% reciclados e recicláveis**; bobinas com certificação **FSC** (atenção: a linha de **sacos de papel não é certificada FSC** — não prometer selo onde não há).
-- Unidades: **matriz em Sapucaia (RJ)** e **filial em Juiz de Fora (MG)**.
-- Tagline da casa: **"Garantir o futuro reciclando o presente."**
-
-## Princípios de escrita (LinkedIn corporativo)
-
-Gancho nas duas primeiras linhas, antes do "ver mais" — nada de "nós, da Paraibuna, temos o prazer de". Uma ideia por post. Pessoas na frente do produto, inclusive nos posts de produto. Link sempre no primeiro comentário. CTA no fim. Frase curta, tom humano e específico. Nos posts de pessoas, quem aparece e assina é a pessoa, não "a empresa".
-
-## As 5 lentes de reaproveitamento
-
-Para falar de novo sem repetir, passe o tema por uma destas lentes: **bastidor/processo** (o produto pronto vira "como é feito"), **POV do cliente** (a marca/cliente conta o que resolveu), **dado/número** (uma afirmação vira número verificável), **mito vs. verdade** (quebra uma objeção) e **pessoa por trás** (o produto contado por quem o faz).
+**Números reais já embutidos:** +200 mil ton de aparas recicladas/ano · +180 mil ton de papel/ano · +3.000 empregos · fundada em 1962 · produtos 100% reciclados e recicláveis · matriz Sapucaia (RJ) e filial Juiz de Fora (MG) · tagline "Garantir o futuro reciclando o presente".
 
 ---
 
-## Semana 1
+## 01/01 — Sexta — Institucional (virada de ano)
 
-**Sexta, 01/01 — Institucional (virada de ano).** Feriado; produto aqui soa surdo e rende pouco. Post de virada, tom baixo, com número real em vez de clichê de metas. Gancho: "Em 2026, mais de 200 mil toneladas de papel não viraram lixo — voltaram pra linha. É assim que a gente entende recomeço." Lente **dado/número**. CTA leve: "Que 2027 recicle ainda mais." Fecha com a tagline.
+**Em 2026, mais de 200 mil toneladas de papel não viraram lixo. Viraram embalagem de novo.**
 
-**Segunda, 04/01 — Institucional (abertura do ano / economia circular).** Primeiro dia útil, define o tom. Ângulo provocativo em cima do pilar real deles. Gancho: "Reciclar não é o fim da linha. Para a gente, são 180 mil toneladas de papel por ano que começam de novo." Lente **mito vs. verdade** (a embalagem como começo, não descarte).
+Essa é a conta que a gente faz questão de fechar antes de pensar em metas.
 
-**Quarta, 06/01 — Pessoas (Janeiro Branco).** Abre o arco de saúde mental. Fuja do card de campanha: amarre ao valor que a empresa já pratica ("Respeite a vida") e à forte cultura de segurança do trabalho dela — mas puxando do físico para o emocional. Gancho: "A gente fala muito de segurança no chão de fábrica. Janeiro Branco é lembrar que segurança também é o que não se vê." Lente **pessoa por trás** (uma fala real de um colaborador, se possível). *(Reaproveitar/quebrar a fórmula dos posts de efeméride que vocês já fazem.)*
+Cada apara que chega na Paraibuna volta para a linha e começa outra história. Foi assim por mais de 60 anos — e vai seguir sendo em 2027. Para quem transforma descarte em matéria-prima, recomeçar não é promessa de ano novo: é o que a gente faz todo dia.
 
----
+Um ótimo 2027 para você e para quem você ama.
 
-## Semana 2
+*CTA:* Que o nosso próximo ano recicle ainda mais. 💚
 
-**Sexta, 08/01 — Produto: sacos e sacolas de papel (delivery/varejo).** Primeiro dos dois posts da linha. A página vende "versatilidade, resistência e praticidade" para delivery e varejo — então lente **mito vs. verdade** sobre a objeção clássica. Gancho: "'Papel não aguenta delivery.' Aguenta — e a gente mostra o teste." CTA: marcar quem ainda tem medo de sacola de papel. *(Lembrete comercial: pedido mínimo de 10.000 un/tamanho — útil no primeiro comentário, não no corpo.)*
-
-**Segunda, 11/01 — Institucional (reciclagem na prática).** Complementa o 04/01 com a lente **bastidor/processo**: a apara que chega virando papel de novo, e o programa de coleta seletiva. Gancho: "Siga uma apara de papelão dentro da Paraibuna — do caminhão à bobina nova." Reaproveitar material industrial/técnico que já existe, reeditado em tom de "tour".
-
-**Quarta, 13/01 — Pessoas (gente que faz).** Colaborador em destaque, primeira pessoa. Em vez do post de "Dia do Técnico de Segurança" genérico que vocês fazem, humanize: uma pessoa, um rosto, uma fala. Gancho: "Há [X] anos, é [nome] quem garante que todo mundo volte pra casa inteiro. Hoje é ele quem conta." Lente **pessoa por trás**. *(Preencher: 1 pessoa real, tempo de casa, foto, uma fala dela.)*
+*1º comentário:* (nenhum link necessário)
+*Hashtags:* #Paraibuna #EconomiaCircular #Reciclagem #Sustentabilidade
 
 ---
 
-## Semana 3
+## 04/01 — Segunda — Institucional (abertura do ano)
 
-**Sexta, 15/01 — Produto: WTL (White Top Liner).** Primeiro post de WTL. É um **papel duplex** com cobertura de celulose branqueada e base parda, feito para **embalagem que precisa se destacar no ponto de venda** (alvura, impressão de alta qualidade). Público: marcas e convertedores, não consumidor final. Lente **POV do cliente**. Gancho: "Sua embalagem tem 3 segundos na gôndola pra ser escolhida. O White Top Liner existe pra ganhar esses 3 segundos." Desenvolver: alvura e superfície para impressão → destaque no PDV. CTA: orçamento/contato comercial.
+**Reciclar não é o fim da linha. Para a gente, são 180 mil toneladas de papel por ano que começam de novo.**
 
-**Segunda, 18/01 — Institucional (Embalando Bem – Rumo à Liberdade).** Um dos conteúdos mais fortes da empresa, e hoje usado só como "apelo para marcas comprarem". Vire para a transformação humana. O projeto, em parceria com a Penitenciária José Edson Cavalieri, capacita mulheres privadas de liberdade para produzir **sacos e sacolas de papel**. Gancho: "Seis mulheres aprenderam a fazer sacolas de papel atrás das grades. O que elas estão reconstruindo não cabe numa sacola." Lente **pessoa por trás**. CTA: como marcas podem comprar e apoiar.
+Primeiro dia útil de 2027, e a nossa pergunta segue a mesma: o que a embalagem deixa para trás?
 
-**Quarta, 20/01 — Pessoas: PCD (o conteúdo de PCD do mês).** Agora com lastro real: a empresa mantém **programa permanente de vagas para PCD** em JF e Sapucaia, com currículos aceitos o ano todo. Em vez de repetir o card do Dia da PCD que já foi ao ar, conte por uma pessoa. Gancho: "'Programa de inclusão' é fácil de escrever num banner. Difícil é o primeiro dia de trabalho — e é dele que a gente quer falar." Lente **pessoa por trás** + CTA real: "Vagas inclusivas abertas o ano todo." *(Preencher: 1 colaborador PCD disposto a aparecer; se não houver, manter o foco no programa e no CTA de vagas, sem números que vocês não divulgam.)*
+Aqui a resposta é "pouca coisa" — porque o que seria descarte vira bobina nova. Papel 100% reciclado e reciclável não é posicionamento de marketing; é o processo, do portão da fábrica até o produto final.
 
----
+Começamos o ano com a missão de sempre: garantir o futuro reciclando o presente.
 
-## Semana 4
+*CTA:* Qual embalagem da sua empresa ainda não fecha esse ciclo? Vamos conversar.
 
-**Sexta, 22/01 — Produto: sacos e sacolas (ângulo processo + impacto).** Segundo post da linha, agora amarrando produto e social: parte das sacolas nasce das mãos das mulheres do Embalando Bem. Lente **bastidor/processo** + história. Gancho: "Essa sacola passou por mais mãos do que você imagina — e por mais histórias também." Diferente do 08/01 (que foi resistência/mito). CTA: conhecer a linha de delivery/varejo.
-
-**Segunda, 25/01 — Institucional: Dia Mundial da Educação (24/01) + educação ambiental.** O 24 cai no domingo; trago a data para a segunda institucional. Sem programa escolar próprio, o encaixe real é a **educação ambiental** que vocês já fazem (cartilha do Dia da Água, Quiz de Sustentabilidade, ações de coleta seletiva interna e externa). Gancho: "Reciclar bem se aprende. No Dia Mundial da Educação, nossa aula favorita é sobre o que fazer com o papel depois." Lente **dado/número** (quantas pessoas já passaram pelas ações) ou **bastidor**. *(Preencher: números/materiais da educação ambiental que possam ser mostrados.)*
-
-**Quarta, 27/01 — Pessoas: diversidade e inclusão como cultura (fecha o Janeiro Branco).** Fecha o arco de bem-estar e conecta com o que já é tema recorrente de vocês (Consciência Negra, Novembro Azul, PCD). Em vez de mais uma efeméride isolada, costure num só fio: o que liga essas pautas é a mesma cultura. Gancho: "Consciência Negra, Novembro Azul, inclusão de PCD, saúde mental. Não são datas soltas — são a mesma pergunta: as pessoas cabem aqui inteiras?" Lente **pessoa por trás**.
-
-**Sexta, 29/01 — Produto: WTL (ângulo bastidor/técnico).** Segundo post de WTL, lente diferente do 15/01. Agora **bastidor/processo**: como se fabrica um papel duplex com alvura controlada (celulose branqueada na cobertura, base parda) e por que isso importa para quem imprime. Gancho: "Branco não é só branco. Veja por que a alvura do nosso White Top Liner é decisão de engenharia, não de acaso." Público B2B/trade. CTA: amostra/contato comercial.
+*1º comentário:* [link para a página de produtos / contato comercial]
+*Hashtags:* #EconomiaCircular #Embalagens #ESG #Paraibuna
 
 ---
 
-## Cobertura das regras
+## 06/01 — Quarta — Pessoas (Janeiro Branco)
 
-- 3 posts/semana; seg institucional, qua pessoas, sex produto: **ok**.
-- 2 posts de sacos e sacolas (08 e 22) + 2 de WTL (15 e 29): **ok**.
-- 1 conteúdo de PCD no mês (20), com lastro no programa real: **ok**.
-- Datas comemorativas com ligação real: Janeiro Branco (06 e 27) e Dia Mundial da Educação → educação ambiental (25): **ok**.
-- Virada de ano sem queimar o feriado com post de produto (01): **ok**.
-- Quebra da fórmula "efeméride + card" embutida em cada post: **ok**.
+**A gente fala o ano inteiro sobre segurança no chão de fábrica. Janeiro Branco é lembrar que nem todo risco dá para ver.**
 
-## O que ainda preciso de você
+Capacete protege a cabeça. Mas e o que acontece dentro dela?
 
-1. **Pessoas reais** para os posts de 13/01 (colaborador), 20/01 (PCD) e para humanizar o Janeiro Branco — nome, foto e uma fala. Sem gente real, esses posts voltam a ser card genérico.
-2. **Números da educação ambiental** (25/01): quantas pessoas/escolas já passaram pelas ações, materiais que podem ser mostrados.
-3. **Legendas dos posts antigos** do Instagram que você quer reaproveitar — o Instagram me bloqueia (429), então só consigo virar o ângulo dos posts reais se você colar o texto aqui.
-4. Confirmar o **tom** do WTL: falamos com a marca dona do produto (dono da embalagem) ou com o convertedor/gráfica que compra o papel? Mudo a linguagem conforme o alvo.
+Saúde mental não é pauta bonita para um mês — é condição para alguém trabalhar bem, voltar para casa inteiro e continuar inteiro no dia seguinte. No Janeiro Branco, o nosso compromisso é o mesmo de todo dia: cuidar de gente antes de cuidar de produção.
+
+Respeite a vida. A sua também.
+
+*CTA:* Como a sua empresa fala de saúde mental sem transformar em slogan? Conta aqui nos comentários.
+
+*1º comentário:* [se houver, canal de apoio interno / CVV 188]
+*Hashtags:* #JaneiroBranco #SaúdeMental #Pessoas #Paraibuna
+
+---
+
+## 08/01 — Sexta — Produto: sacos e sacolas de papel
+
+**"Papel não aguenta delivery." Aguenta — e a gente leva o teste a sério.**
+
+Quem já carregou uma marmita pesada numa sacola torcendo para não rasgar entende o problema de perto.
+
+Os sacos de papel da Paraibuna são feitos para delivery e varejo de verdade: resistência, versatilidade e a vantagem de serem recicláveis — sem trocar firmeza por sustentabilidade. A embalagem é a primeira coisa que o cliente segura. Ela não pode falhar na porta.
+
+*CTA:* Quer testar na sua operação? Fala com a gente.
+
+*1º comentário:* Produção a partir de 10.000 unidades por tamanho. Peça seu orçamento: [link/WhatsApp comercial]
+*Hashtags:* #Delivery #Embalagens #SacolaDePapel #Varejo #Paraibuna
+
+---
+
+## 11/01 — Segunda — Institucional (reciclagem na prática)
+
+**Siga uma apara de papelão por dentro da Paraibuna: ela entra como descarte e sai como bobina nova.**
+
+Não é mágica — é processo. E começa muito antes da fábrica, na coleta seletiva.
+
+São mais de 200 mil toneladas de aparas recicladas por ano, que a gente transforma em papel de alta resistência. O que para muita gente é lixo, para nós é o início da linha de produção. Economia circular, quando funciona de verdade, é quase invisível para o consumidor — e decisiva para o planeta.
+
+*CTA:* Comenta o que mais te surpreende nesse caminho do papel.
+
+*1º comentário:* [sugestão de formato: vídeo ou carrossel do processo produtivo]
+*Hashtags:* #EconomiaCircular #Reciclagem #Sustentabilidade #Paraibuna
+
+---
+
+## 13/01 — Quarta — Pessoas (gente que faz)
+
+> ⚠️ Este é o único post que depende de uma pessoa real. A copy está pronta; só encaixe nome, cargo, tempo de casa e uma fala verdadeira.
+
+**Há [TEMPO DE CASA] anos, é [NOME] quem ajuda a garantir que todo mundo aqui volte para casa inteiro.**
+
+[NOME] é [CARGO] na unidade de [Juiz de Fora/Sapucaia].
+
+[1 a 2 frases com a trajetória ou uma fala da pessoa — ex.: "Quando entrei, eram X. Hoje a gente é referência em segurança", conta.] Por trás de cada tonelada de papel que sai daqui, tem gente como [ele/ela] fazendo o lugar funcionar com cuidado.
+
+Produção começa por pessoas. Sempre.
+
+*CTA:* Marca aqui alguém que é peça-chave onde você trabalha.
+
+*1º comentário:* (opcional — mais fotos da pessoa no dia a dia)
+*Hashtags:* #GentequeFaz #Pessoas #Paraibuna #OrgulhoDeSerParaibuna
+
+---
+
+## 15/01 — Sexta — Produto: WTL (White Top Liner) — ângulo do cliente
+
+**Sua embalagem tem 3 segundos na gôndola para ser escolhida. O White Top Liner existe para ganhar esses 3 segundos.**
+
+O WTL é um papel duplex com cobertura de celulose branqueada: alvura alta e superfície pronta para impressão de qualidade.
+
+Na prática, é a diferença entre uma embalagem que some na prateleira e uma que para o olhar do cliente. Para marcas que disputam atenção no ponto de venda, o papel não é detalhe — é vendedor. E segue reciclável, como tudo o que fazemos.
+
+*CTA:* Quer ver amostras do WTL para a sua linha?
+
+*1º comentário:* Fale com o nosso comercial: [link/WhatsApp]
+*Hashtags:* #WhiteTopLiner #Embalagens #PontoDeVenda #PackagingDesign #Paraibuna
+
+---
+
+## 18/01 — Segunda — Institucional (Embalando Bem – Rumo à Liberdade)
+
+**Seis mulheres aprenderam a fazer sacolas de papel atrás das grades. O que elas estão reconstruindo não cabe numa sacola.**
+
+O Embalando Bem – Rumo à Liberdade é uma iniciativa da Paraibuna em parceria com a Penitenciária José Edson Cavalieri.
+
+É capacitação de mulheres privadas de liberdade para a produção de sacos e sacolas de papel — trabalho, renda e um caminho real de ressocialização. E cada pedido de uma marca é um empurrão nesse caminho. Embalagem também pode embalar recomeço.
+
+*CTA:* A sua marca quer comprar com propósito? Veja como apoiar o projeto.
+
+*1º comentário:* [link sobre o Embalando Bem / contato]
+*Hashtags:* #EmbalandoBem #Ressocialização #ImpactoSocial #ESG #Paraibuna
+
+---
+
+## 20/01 — Quarta — Pessoas: PCD (conteúdo de PCD do mês)
+
+**"Programa de inclusão" é fácil de escrever num banner. Difícil — e importante — é o primeiro dia de trabalho.**
+
+A Paraibuna mantém um programa permanente de vagas para pessoas com deficiência nas unidades de Juiz de Fora (MG) e Sapucaia (RJ) — com currículos abertos o ano inteiro, não só em data comemorativa.
+
+Inclusão de verdade não é cota preenchida: é alguém chegando, sendo bem recebido e construindo carreira. [Opcional, se houver pessoa disposta a aparecer: inserir aqui 1 fala de um colaborador PCD sobre o dia a dia.] A inclusão transforma — e a gente faz questão que transforme para valer.
+
+*CTA:* Conhece alguém que combina com a nossa equipe? Nossas vagas inclusivas estão abertas.
+
+*1º comentário:* Cadastre o currículo: [link das vagas inclusivas]
+*Hashtags:* #Inclusão #PCD #DiversidadeeInclusão #VagasInclusivas #Paraibuna
+
+---
+
+## 22/01 — Sexta — Produto: sacos e sacolas (processo + impacto)
+
+**Essa sacola passou por mais mãos do que você imagina. E por mais histórias também.**
+
+Parte dos sacos e sacolas de papel da Paraibuna nasce das mãos das mulheres do Embalando Bem, dentro do nosso projeto de capacitação e ressocialização.
+
+Mesma resistência, mesma qualidade para delivery e varejo — com uma camada de propósito que a concorrência não tem como copiar. Quando você escolhe de quem compra, você escolhe o que fortalece.
+
+*CTA:* Quer sacolas com essa história na sua loja? Fala com a gente.
+
+*1º comentário:* Orçamento a partir de 10.000 un/tamanho: [link/WhatsApp]
+*Hashtags:* #SacolaDePapel #ImpactoSocial #Varejo #EmbalandoBem #Paraibuna
+
+---
+
+## 25/01 — Segunda — Institucional: Dia Mundial da Educação (24/01) + educação ambiental
+
+**Reciclar bem se aprende. Neste Dia Mundial da Educação, a nossa aula preferida é sobre o que fazer com o papel depois.**
+
+O Dia Mundial da Educação é dia 24 — e a gente aproveita para falar da educação que pratica o ano inteiro.
+
+São ações de educação ambiental dentro e fora da empresa: da cartilha do Dia da Água ao nosso Quiz de Sustentabilidade e aos programas de coleta seletiva. Porque economia circular não se sustenta só com máquina — se sustenta com gente que entende por que separar o resíduo importa. Ensinar a reciclar é plantar o próximo ciclo.
+
+*CTA:* Quer os nossos materiais de educação ambiental para a sua escola ou equipe? Comenta aqui.
+
+*1º comentário:* [se houver dado: "já alcançamos X pessoas/escolas" + link dos materiais]
+*Hashtags:* #DiaMundialDaEducação #EducaçãoAmbiental #Sustentabilidade #Paraibuna
+
+---
+
+## 27/01 — Quarta — Pessoas: diversidade e inclusão como cultura (fecha o Janeiro Branco)
+
+**Consciência Negra, Novembro Azul, inclusão de PCD, saúde mental. Não são datas soltas — são a mesma pergunta.**
+
+A pergunta é: as pessoas cabem aqui inteiras?
+
+Começamos janeiro falando de saúde mental e fechamos o mês amarrando o fio, porque cuidar de gente não é calendário de efemérides — é cultura. E um lugar onde cada um pode chegar como é costuma ser, também, um lugar que funciona melhor.
+
+Para 2027, o compromisso é esse: menos data no banner, mais gente cuidada no dia a dia.
+
+*CTA:* O que faz você se sentir parte de verdade onde trabalha? Conta aqui.
+
+*1º comentário:* (nenhum link necessário)
+*Hashtags:* #DiversidadeeInclusão #CulturaOrganizacional #Pessoas #Paraibuna
+
+---
+
+## 29/01 — Sexta — Produto: WTL (White Top Liner) — ângulo técnico
+
+**Branco não é só branco. A alvura do nosso White Top Liner é decisão de engenharia, não acaso.**
+
+O WTL é um papel duplex: cobertura de celulose branqueada sobre uma base parda, com tratamento de superfície para receber impressão de alta qualidade.
+
+Esse controle de alvura é o que permite cores fiéis e acabamento premium na embalagem final — o tipo de detalhe que quem imprime sente na hora. É engenharia de papel a serviço de quem precisa que a marca salte na prateleira. Técnico por dentro, impacto por fora.
+
+*CTA:* Quer a ficha técnica do WTL? Pede para o nosso comercial.
+
+*1º comentário:* [link/WhatsApp comercial]
+*Hashtags:* #WhiteTopLiner #Papel #Embalagens #Indústria #Paraibuna
+
+---
+
+## Resumo da grade
+
+| Data | Dia | Eixo | Tema |
+|---|---|---|---|
+| 01/01 | Sex | Institucional | Virada de ano (feriado) |
+| 04/01 | Seg | Institucional | Economia circular |
+| 06/01 | Qua | Pessoas | Janeiro Branco |
+| 08/01 | Sex | Produto | Sacos e sacolas (resistência) |
+| 11/01 | Seg | Institucional | Reciclagem na prática |
+| 13/01 | Qua | Pessoas | Colaborador em destaque* |
+| 15/01 | Sex | Produto | WTL (destaque no PDV) |
+| 18/01 | Seg | Institucional | Embalando Bem |
+| 20/01 | Qua | Pessoas | PCD |
+| 22/01 | Sex | Produto | Sacos e sacolas (impacto social) |
+| 25/01 | Seg | Institucional | Dia Mundial da Educação |
+| 27/01 | Qua | Pessoas | Diversidade e inclusão |
+| 29/01 | Sex | Produto | WTL (técnico) |
+
+\* Único post que depende de uma pessoa real para ficar 100% pronto.
+
+**Preenchimentos pendentes (tudo o mais está final):** a pessoa do 13/01 (nome, cargo, tempo de casa, fala); os links comerciais/WhatsApp e das vagas inclusivas para os primeiros comentários; e, se quiser, a fala de um colaborador PCD (20/01) e um número de alcance da educação ambiental (25/01).
