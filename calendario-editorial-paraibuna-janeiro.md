@@ -1,271 +1,271 @@
-# Calendário Editorial — LinkedIn Paraibuna Embalagens — Janeiro/2027
-### Estratégia com base em benchmark + 13 posts desenvolvidos
-
----
-
-## 1. Benchmark de mercado (dados reais, não achismo)
-
-**Desempenho por formato** (Socialinsider, base de ~1,3 milhão de posts; taxas de engajamento médias):
-
-| Formato | Engajamento | Leitura |
-|---|---|---|
-| Documento nativo / carrossel | ~7,0% | **melhor formato** |
-| Multi-imagem | ~6,5% | muito forte |
-| Vídeo | ~6,0% | forte |
-| Imagem única | ~5,3% | ok |
-| Texto puro | ~4,5% | ok para advocacy |
-| Enquete | ~4,2% | situacional |
-| Post com link | ~3,25% | **pior formato** |
-
-**Contexto do setor** (Oktopost Q1/2026): a mediana de engajamento de páginas B2B é ~5%, e o topo do quartil ~8,6%. **Manufatura/indústria engaja acima da média** (~7%), e páginas de **porte médio superam as gigantes** por post. A Paraibuna — 501-1.000 funcionários, ~26 mil seguidores — está exatamente na faixa de maior rendimento, então há espaço para crescer.
-
-**Employee advocacy:** posts publicados por colaboradores chegam a **~14x mais engajamento** que os da página oficial (Vulse), e o LinkedIn já mostrou que conteúdo compartilhado por funcionário gera ação da audiência. Distribuição não é detalhe — é alavanca.
-
-### O gap da Paraibuna hoje
-O feed atual é, em maioria, **card de data comemorativa + post institucional com link** — ou seja, concentrado no formato de **pior desempenho** (3,25%). O caminho não é postar mais; é **migrar o mix para carrossel, vídeo e voz de colaborador**, que é onde o engajamento mora. Este calendário já faz isso: dos 13 posts, a maioria sai em carrossel ou vídeo, e nenhum depende de link no corpo para funcionar.
-
-*Fontes do benchmark: Socialinsider (formatos), Oktopost Q1/2026 (setor/porte), Vulse e LinkedIn (advocacy), Search Engine Journal (link +13%).*
-
----
-
-## 2. Regras de escrita e distribuição
-
-- Gancho nas duas primeiras linhas (antes do "ver mais"). Uma ideia por post. Pessoas na frente do produto.
-- **Formato primeiro:** todo post nasce decidindo se é carrossel, vídeo, multi-imagem ou texto — não um "card + legenda" por reflexo.
-- **Link:** teste link no corpo vs. no 1º comentário e compare na sua própria página. Não existe regra universal; o estudo do LinkedIn aponta ganho de ~13% com link. (Esqueça o "nunca ponha link".)
-- **Advocacy:** todo post institucional e de pessoas deve ser **compartilhado pelos colaboradores e lideranças** nos perfis pessoais. É o maior multiplicador gratuito que vocês têm.
-- 3 a 5 hashtags. CTA sempre. Nos posts de pessoas, quem assina é a pessoa.
-
-**Números reais da empresa já embutidos:** +200 mil ton de aparas recicladas/ano · +180 mil ton de papel/ano · +3.000 empregos · fundada em 1962 · produtos 100% reciclados e recicláveis · matriz Sapucaia (RJ) e filial Juiz de Fora (MG) · tagline "Garantir o futuro reciclando o presente".
-
----
-
-## 3. Os 13 posts (copy pronta)
-
-O que estiver entre `[colchetes]` é a única coisa a preencher (pessoa real ou dado interno). Todo o resto é final.
-
----
-
-### 01/01 — Sexta — Institucional (virada de ano)
-**Formato:** vídeo curto (15-20s) OU imagem única. **Distribuição:** compartilhar em todos os perfis da liderança.
-
-**Em 2026, mais de 200 mil toneladas de papel não viraram lixo. Viraram embalagem de novo.**
-
-Essa é a conta que a gente faz questão de fechar antes de pensar em metas.
-
-Cada apara que chega na Paraibuna volta para a linha e começa outra história. Foi assim por mais de 60 anos — e vai seguir sendo em 2027. Para quem transforma descarte em matéria-prima, recomeçar não é promessa de ano novo: é o que a gente faz todo dia.
-
-Um ótimo 2027 para você e para quem você ama. Que ele recicle ainda mais. 💚
-
-*Hashtags:* #Paraibuna #EconomiaCircular #Reciclagem #Sustentabilidade
-
----
-
-### 04/01 — Segunda — Institucional (economia circular)
-**Formato:** carrossel (o ciclo do papel em 5-6 cards). **Distribuição:** comercial compartilha.
-
-**Reciclar não é o fim da linha. Para a gente, são 180 mil toneladas de papel por ano que começam de novo.**
-
-Primeiro dia útil de 2027, e a nossa pergunta segue a mesma: o que a embalagem deixa para trás?
-
-Aqui a resposta é "pouca coisa" — porque o que seria descarte vira bobina nova. Papel 100% reciclado e reciclável não é posicionamento de marketing; é o processo, do portão da fábrica ao produto final.
-
-Começamos o ano com a missão de sempre: garantir o futuro reciclando o presente.
-
-*CTA:* Qual embalagem da sua empresa ainda não fecha esse ciclo? Vamos conversar.
-*Hashtags:* #EconomiaCircular #Embalagens #ESG #Paraibuna
-
----
-
-### 06/01 — Quarta — Pessoas (Janeiro Branco)
-**Formato:** vídeo curto de um líder falando à câmera (advocacy) OU texto publicado por um gestor. **Distribuição:** o líder posta no perfil dele e a página compartilha.
-
-**A gente fala o ano inteiro sobre segurança no chão de fábrica. Janeiro Branco é lembrar que nem todo risco dá para ver.**
-
-Capacete protege a cabeça. Mas e o que acontece dentro dela?
-
-Saúde mental não é pauta bonita para um mês — é condição para alguém trabalhar bem, voltar para casa inteiro e continuar inteiro no dia seguinte. No Janeiro Branco, o nosso compromisso é o mesmo de todo dia: cuidar de gente antes de cuidar de produção.
-
-Respeite a vida. A sua também.
-
-*CTA:* Como a sua empresa fala de saúde mental sem transformar em slogan? Conta nos comentários.
-*1º comentário:* CVV 188 — apoio emocional, 24h.
-*Hashtags:* #JaneiroBranco #SaúdeMental #Pessoas #Paraibuna
-
----
-
-### 08/01 — Sexta — Produto: sacos e sacolas (resistência)
-**Formato:** vídeo (o teste de resistência — peso real na sacola). **Distribuição:** time comercial compartilha.
-
-**"Papel não aguenta delivery." Aguenta — e a gente leva o teste a sério.**
-
-Quem já carregou uma marmita pesada numa sacola torcendo para não rasgar entende o problema de perto.
-
-Os sacos de papel da Paraibuna são feitos para delivery e varejo de verdade: resistência, versatilidade e a vantagem de serem recicláveis — sem trocar firmeza por sustentabilidade. A embalagem é a primeira coisa que o cliente segura. Ela não pode falhar na porta.
-
-*CTA:* Quer testar na sua operação? Fala com a gente.
-*1º comentário:* Produção a partir de 10.000 un/tamanho. Orçamento: [link/WhatsApp].
-*Hashtags:* #Delivery #Embalagens #SacolaDePapel #Varejo #Paraibuna
-
----
-
-### 11/01 — Segunda — Institucional (reciclagem na prática)
-**Formato:** vídeo OU carrossel do processo (da apara à bobina). **Distribuição:** operação e liderança compartilham.
-
-**Siga uma apara de papelão por dentro da Paraibuna: ela entra como descarte e sai como bobina nova.**
-
-Não é mágica — é processo. E começa muito antes da fábrica, na coleta seletiva.
-
-São mais de 200 mil toneladas de aparas recicladas por ano, que a gente transforma em papel de alta resistência. O que para muita gente é lixo, para nós é o início da linha de produção. Economia circular, quando funciona de verdade, é quase invisível para o consumidor — e decisiva para o planeta.
-
-*CTA:* Comenta o que mais te surpreende nesse caminho do papel.
-*Hashtags:* #EconomiaCircular #Reciclagem #Sustentabilidade #Paraibuna
-
----
-
-### 13/01 — Quarta — Pessoas (gente que faz)
-**Formato:** retrato + texto, **publicado pela própria pessoa** e compartilhado pela página (advocacy = maior alavanca aqui).
-> ⚠️ Único post que depende de pessoa real. Copy pronta; encaixe nome, cargo, tempo de casa e uma fala verdadeira.
-
-**Há [TEMPO DE CASA] anos, é [NOME] quem ajuda a garantir que todo mundo aqui volte para casa inteiro.**
-
-[NOME] é [CARGO] na unidade de [Juiz de Fora/Sapucaia].
-
-[1 a 2 frases com a trajetória ou uma fala real — ex.: "Quando entrei, a gente era X. Hoje é referência em segurança", conta.] Por trás de cada tonelada de papel que sai daqui, tem gente como [ele/ela] fazendo o lugar funcionar com cuidado.
-
-Produção começa por pessoas. Sempre.
-
-*CTA:* Marca aqui alguém que é peça-chave onde você trabalha.
-*Hashtags:* #GentequeFaz #Pessoas #Paraibuna
-
----
-
-### 15/01 — Sexta — Produto: WTL (White Top Liner) — ângulo do cliente
-**Formato:** multi-imagem (embalagem apagada vs. embalagem com WTL na gôndola). **Distribuição:** comercial.
-
-**Sua embalagem tem 3 segundos na gôndola para ser escolhida. O White Top Liner existe para ganhar esses 3 segundos.**
-
-O WTL é um papel duplex com cobertura de celulose branqueada: alvura alta e superfície pronta para impressão de qualidade.
-
-Na prática, é a diferença entre uma embalagem que some na prateleira e uma que para o olhar do cliente. Para marcas que disputam atenção no ponto de venda, o papel não é detalhe — é vendedor. E segue reciclável, como tudo o que fazemos.
-
-*CTA:* Quer amostras do WTL para a sua linha?
-*1º comentário:* Fale com o comercial: [link/WhatsApp].
-*Hashtags:* #WhiteTopLiner #Embalagens #PontoDeVenda #PackagingDesign #Paraibuna
-
----
-
-### 18/01 — Segunda — Institucional (Embalando Bem – Rumo à Liberdade)
-**Formato:** vídeo (história humana — o formato mais forte para impacto social). **Distribuição:** liderança e RH compartilham.
-
-**Seis mulheres aprenderam a fazer sacolas de papel atrás das grades. O que elas estão reconstruindo não cabe numa sacola.**
-
-O Embalando Bem – Rumo à Liberdade é uma iniciativa da Paraibuna em parceria com a Penitenciária José Edson Cavalieri.
-
-É capacitação de mulheres privadas de liberdade para a produção de sacos e sacolas de papel — trabalho, renda e um caminho real de ressocialização. E cada pedido de uma marca é um empurrão nesse caminho. Embalagem também pode embalar recomeço.
-
-*CTA:* A sua marca quer comprar com propósito? Veja como apoiar o projeto.
-*1º comentário:* [link sobre o Embalando Bem / contato].
-*Hashtags:* #EmbalandoBem #Ressocialização #ImpactoSocial #ESG #Paraibuna
-
----
-
-### 20/01 — Quarta — Pessoas: PCD
-**Formato:** vídeo depoimento OU texto publicado por um líder/RH (advocacy). **Distribuição:** RH e liderança postam.
-
-**"Programa de inclusão" é fácil de escrever num banner. Difícil — e importante — é o primeiro dia de trabalho.**
-
-A Paraibuna mantém um programa permanente de vagas para pessoas com deficiência nas unidades de Juiz de Fora (MG) e Sapucaia (RJ) — com currículos abertos o ano inteiro, não só em data comemorativa.
-
-Inclusão de verdade não é cota preenchida: é alguém chegando, sendo bem recebido e construindo carreira. [Opcional: inserir 1 fala de um colaborador PCD sobre o dia a dia.] A inclusão transforma — e a gente faz questão que transforme para valer.
-
-*CTA:* Conhece alguém que combina com a nossa equipe? Nossas vagas inclusivas estão abertas.
-*1º comentário:* Cadastre o currículo: [link das vagas inclusivas].
-*Hashtags:* #Inclusão #PCD #DiversidadeeInclusão #VagasInclusivas #Paraibuna
-
----
-
-### 22/01 — Sexta — Produto: sacos e sacolas (processo + impacto)
-**Formato:** carrossel foto-história (as mãos, o processo, o produto final). **Distribuição:** comercial + liderança.
-
-**Essa sacola passou por mais mãos do que você imagina. E por mais histórias também.**
-
-Parte dos sacos e sacolas de papel da Paraibuna nasce das mãos das mulheres do Embalando Bem, dentro do nosso projeto de capacitação e ressocialização.
-
-Mesma resistência, mesma qualidade para delivery e varejo — com uma camada de propósito que a concorrência não tem como copiar. Quando você escolhe de quem compra, você escolhe o que fortalece.
-
-*CTA:* Quer sacolas com essa história na sua loja? Fala com a gente.
-*1º comentário:* Orçamento a partir de 10.000 un/tamanho: [link/WhatsApp].
-*Hashtags:* #SacolaDePapel #ImpactoSocial #Varejo #EmbalandoBem #Paraibuna
-
----
-
-### 25/01 — Segunda — Institucional: Dia Mundial da Educação (24/01) + educação ambiental
-**Formato:** carrossel (documento nativo — o melhor formato, e casa com "educação"). **Distribuição:** liderança compartilha.
-
-**Reciclar bem se aprende. Neste Dia Mundial da Educação, a nossa aula preferida é sobre o que fazer com o papel depois.**
-
-O Dia Mundial da Educação é dia 24 — e a gente aproveita para falar da educação que pratica o ano inteiro.
-
-São ações de educação ambiental dentro e fora da empresa: da cartilha do Dia da Água ao nosso Quiz de Sustentabilidade e aos programas de coleta seletiva. Porque economia circular não se sustenta só com máquina — se sustenta com gente que entende por que separar o resíduo importa. Ensinar a reciclar é plantar o próximo ciclo.
-
-*CTA:* Quer os nossos materiais de educação ambiental para a sua escola ou equipe? Comenta aqui.
-*1º comentário:* [se houver dado: "já alcançamos X pessoas/escolas" + link dos materiais].
-*Hashtags:* #DiaMundialDaEducação #EducaçãoAmbiental #Sustentabilidade #Paraibuna
-
----
-
-### 27/01 — Quarta — Pessoas: diversidade e inclusão como cultura (fecha o Janeiro Branco)
-**Formato:** texto forte publicado pela liderança (advocacy) OU carrossel amarrando as datas. **Distribuição:** liderança posta.
-
-**Consciência Negra, Novembro Azul, inclusão de PCD, saúde mental. Não são datas soltas — são a mesma pergunta.**
-
-A pergunta é: as pessoas cabem aqui inteiras?
-
-Começamos janeiro falando de saúde mental e fechamos o mês amarrando o fio, porque cuidar de gente não é calendário de efemérides — é cultura. E um lugar onde cada um pode chegar como é costuma ser, também, um lugar que funciona melhor.
-
-Para 2027, o compromisso é esse: menos data no banner, mais gente cuidada no dia a dia.
-
-*CTA:* O que faz você se sentir parte de verdade onde trabalha? Conta aqui.
-*Hashtags:* #DiversidadeeInclusão #CulturaOrganizacional #Pessoas #Paraibuna
-
----
-
-### 29/01 — Sexta — Produto: WTL (White Top Liner) — ângulo técnico
-**Formato:** carrossel técnico (documento nativo — o melhor formato para conteúdo SME/técnico). **Distribuição:** comercial.
-
-**Branco não é só branco. A alvura do nosso White Top Liner é decisão de engenharia, não acaso.**
-
-O WTL é um papel duplex: cobertura de celulose branqueada sobre uma base parda, com tratamento de superfície para receber impressão de alta qualidade.
-
-Esse controle de alvura é o que permite cores fiéis e acabamento premium na embalagem final — o tipo de detalhe que quem imprime sente na hora. É engenharia de papel a serviço de quem precisa que a marca salte na prateleira. Técnico por dentro, impacto por fora.
-
-*CTA:* Quer a ficha técnica do WTL? Pede para o nosso comercial.
-*1º comentário:* [link/WhatsApp comercial].
-*Hashtags:* #WhiteTopLiner #Papel #Embalagens #Indústria #Paraibuna
-
----
-
-## 4. Grade do mês
-
-| Data | Dia | Eixo | Tema | Formato (pró-benchmark) |
+# Calendário Editorial — Paraibuna Embalagens — Janeiro/2027
+### Versão ajustada à linha editorial real (formato, voz e dados de vocês)
+
+## O que foi ajustado
+- Adotada a estrutura real de vocês por post: **Editoria · Canais · Objetivo · Desenvolvimento (slide a slide) · Dado + fonte · Direção de arte · Legenda LinkedIn · Legenda Instagram**.
+- Mantida a voz real: carrossel com pouco texto e o número como herói, posicionamento "soluções em proteção", duas legendas por canal.
+- **Cortado** o que era invenção minha e não existe na linha de vocês: Janeiro Branco, enquadramento do Embalando Bem e "diversidade" genérica.
+- Preenchidos os buracos do rascunho (11, 20, 22/01 e 25/01) no mesmo padrão.
+- Corrigido o dado de empregos: **+1.000 diretos e +3.000 indiretos**.
+- Mês fechado em **12 posts** (3/semana × 4 semanas). 01/01 é feriado — fora da grade (opcional: um card leve de virada, se quiserem).
+
+## Grade do mês
+
+| Data | Dia | Editoria | Tema | Produto |
 |---|---|---|---|---|
-| 01/01 | Sex | Institucional | Virada de ano | Vídeo curto / imagem |
-| 04/01 | Seg | Institucional | Economia circular | Carrossel |
-| 06/01 | Qua | Pessoas | Janeiro Branco | Vídeo de líder (advocacy) |
-| 08/01 | Sex | Produto | Sacos (resistência) | Vídeo |
-| 11/01 | Seg | Institucional | Reciclagem na prática | Vídeo / carrossel |
-| 13/01 | Qua | Pessoas | Colaborador* | Retrato (perfil da pessoa) |
-| 15/01 | Sex | Produto | WTL (PDV) | Multi-imagem |
-| 18/01 | Seg | Institucional | Embalando Bem | Vídeo |
-| 20/01 | Qua | Pessoas | PCD | Vídeo / texto de líder |
-| 22/01 | Sex | Produto | Sacos (impacto social) | Carrossel |
-| 25/01 | Seg | Institucional | Dia Mundial da Educação | Carrossel |
-| 27/01 | Qua | Pessoas | Diversidade e inclusão | Texto de líder / carrossel |
-| 29/01 | Sex | Produto | WTL (técnico) | Carrossel |
+| 04/01 | Seg | Institucional | Economia circular | — |
+| 06/01 | Qua | Pessoas | Olhar de quem faz | — |
+| 08/01 | Sex | Produto | WTL — desempenho no PDV | WTL (1/2) |
+| 11/01 | Seg | Institucional | Engenharia do papelão ondulado | — |
+| 13/01 | Qua | Pessoas | Segurança do trabalho | — |
+| 15/01 | Sex | Produto | Sacos/sacolas — marca | Sacos (1/2) |
+| 18/01 | Seg | Institucional | Soluções em proteção | — |
+| 20/01 | Qua | Pessoas | PCD — vagas inclusivas* | — |
+| 22/01 | Sex | Produto | WTL — técnico (duplex) | WTL (2/2) |
+| 25/01 | Seg | Institucional | Hortifrúti / perdas | — |
+| 27/01 | Qua | Pessoas | Dia da Educação + desenvolvimento | — |
+| 29/01 | Sex | Produto | Sacos/sacolas — processo | Sacos (2/2) |
 
-Mix resultante: 5 carrosséis, 4 vídeos, 1 multi-imagem, 1 retrato, 1 texto, 1 imagem — ou seja, concentrado nos formatos de maior engajamento, e **zero** "card + link" (o formato que a Paraibuna mais usa hoje e o que menos performa).
+WTL: 08 e 22 · Sacos/sacolas: 15 e 29 (2 e 2, como combinado). PCD: 20. Data comemorativa: Dia Internacional da Educação (24/01), no post de 27.
+\* Mantido para cumprir o pedido inicial de 1 PCD/mês — ver "Decisões pendentes".
 
-\* Único post que depende de pessoa real para ficar 100% pronto.
+---
 
-**Preenchimentos pendentes:** a pessoa do 13/01 (nome, cargo, tempo de casa, fala); links comerciais/vagas para os 1os comentários; opcional: fala de um colaborador PCD (20/01) e um número da educação ambiental (25/01).
+## SEMANA 1 — 04, 06 e 08/01
+
+### Post 1 · 04/01 (segunda) — Institucional
+**Canais:** LinkedIn + Instagram
+**Objetivo:** Abrir o ano reposicionando o "reciclado" como vantagem de suprimento e ESG para o cliente, fixando o modelo de economia circular da Paraibuna.
+
+**Desenvolvimento — Carrossel de 4 slides (pouco texto; o número é o herói):**
+- Slide 1 (capa): "Toda caixa tem um começo." (fundo de fibra/apara)
+- Slide 2: ciclo com 4 ícones — apara → papel → embalagem → retorno (1 palavra por etapa)
+- Slide 3: número grande "+200 mil t de aparas recicladas por ano"
+- Slide 4 (fecho): "Garantir o futuro, reciclando o presente." + assinatura Paraibuna
+
+**Dado + fonte:** +200 mil t de aparas/ano (Paraibuna); Brasil é o 6º maior reciclador de papel do mundo (Empapel/Ibá).
+**Direção de arte:** paleta terrosa/verde; nenhum parágrafo na arte — só a palavra ou o número de cada slide.
+
+**Legenda LinkedIn:** Começa o ano e a cadeia de embalagem de papel segue entre as mais circulares da indústria. Na Paraibuna, mais de 200 mil toneladas de aparas são recicladas por ano e voltam ao mercado como papel e solução de embalagem. O Brasil é o 6º maior reciclador de papel do mundo (Empapel/Ibá). Para quem compra embalagem, isso significa matéria-prima rastreável (FSC) e menos pegada no próprio produto. #Embalagem #EconomiaCircular #ESG #PapelãoOndulado
+**Legenda Instagram:** Toda caixa tem um começo — e aqui ele é reciclado. ♻️ Mais de 200 mil toneladas de aparas viram papel e embalagem de novo, todo ano. Reciclar não é discurso: é o nosso modelo. #ParaibunaEmbalagens #EconomiaCircular #EmbalagemDePapel
+
+---
+
+### Post 2 · 06/01 (quarta) — Pessoas
+**Canais:** Instagram (principal) + LinkedIn
+**Objetivo:** Abrir o ano com rosto humano real, mostrando a empresa pelo olhar de quem opera; employer branding e reputação.
+
+**Desenvolvimento — Carrossel de 5 slides (foto real + 1 frase curta por slide):**
+- Slide 1 (capa): "A Paraibuna pelo olhar de quem faz."
+- Slide 2: foto de colaborador(a) da operação + nome e função
+- Slide 3: foto da área de teste/qualidade + nome e função
+- Slide 4: foto do comercial/administrativo + nome e função
+- Slide 5 (fecho): "Mais de 1.000 pessoas. Um propósito: os melhores papéis e embalagens."
+
+**Dado + fonte:** +1.000 empregos diretos e +3.000 indiretos (Paraibuna).
+**Direção de arte:** fotos reais do time (sem banco de imagem); nome e área em lettering discreto.
+
+**Legenda LinkedIn:** Uma operação de mais de 60 anos se sustenta em gente. São mais de 1.000 empregos diretos e 3.000 indiretos por trás de cada papel e cada embalagem da Paraibuna. Neste início de ano, quem aparece é quem faz: da operação à área de teste, do comercial à expedição. #Pessoas #Indústria #ParaibunaEmbalagens
+**Legenda Instagram:** A Paraibuna pelo olhar de quem faz ela acontecer. 💚 Mais de 1.000 pessoas, um propósito: fazer os melhores papéis e embalagens. #ParaibunaEmbalagens #Pessoas #Indústria
+
+---
+
+### Post 3 · 08/01 (sexta) — Produto/Processos (WTL 1/2)
+**Canais:** Instagram + LinkedIn
+**Objetivo:** Reposicionar o WTL como desempenho comercial (não estética): resistência em baixa gramatura + impressão que vende no PDV.
+
+**Desenvolvimento — Carrossel de 5 slides:**
+- Slide 1 (capa): "Papel branco é estética? Não. É desempenho."
+- Slide 2: split visual — face branca | face parda ("WTL: duplex")
+- Slide 3: número "76% das compras se decidem no PDV" (fonte em rodapé pequeno)
+- Slide 4: 2 ícones — alvura (impressão) + resistência (baixa gramatura)
+- Slide 5 (fecho): "Proteger e destacar, sem escolher." + "Fale com nosso time."
+
+**Dado + fonte:** 76% das decisões de compra acontecem no PDV (Popai/Ibope).
+**Direção de arte:** contraste branco/kraft; o número é o foco; sem parágrafo na arte.
+
+**Legenda LinkedIn:** No ponto de venda, a embalagem é o vendedor silencioso: 76% das decisões de compra se dão ali (Popai/Ibope). O White Top Liner (WTL) da Paraibuna responde a isso com uma face branca de alta alvura — impressão de alta qualidade — somada à resistência mecânica mesmo em baixa gramatura. Para quem embala alimento, cosmético ou farma, é proteger e destacar sem precisar escolher. #WTL #WhiteTopLiner #Embalagem #PapelãoOndulado
+**Legenda Instagram:** Papel branco na embalagem é estética? Não — é desempenho. 🎯 76% das compras se decidem na prateleira (Popai/Ibope). O WTL da Paraibuna une alvura para impressão de qualidade e resistência em baixa gramatura. #ParaibunaEmbalagens #WTL #Embalagens
+
+---
+
+## SEMANA 2 — 11, 13 e 15/01
+
+### Post 4 · 11/01 (segunda) — Institucional  🆕 preenchido
+**Canais:** LinkedIn + Instagram
+**Objetivo:** Autoridade técnica — mostrar que uma caixa é engenharia, não commodity, diferenciando "vender caixa" de "entregar solução".
+
+**Desenvolvimento — Carrossel de 5 slides:**
+- Slide 1 (capa): "Uma caixa tem mais engenharia do que você imagina."
+- Slide 2: caixa aberta com detalhes destacados — "Abas. Pontos de resistência. Estrutura ondulada."
+- Slide 3: "A onda do papel define resistência, empilhamento e proteção."
+- Slide 4: "Impressão flexográfica: design multicolor direto na estrutura."
+- Slide 5 (fecho): "Otimização estrutural para cada segmento." + assinatura Paraibuna
+
+**Dado + fonte:** setor de papelão ondulado projetado para crescer +1,9% em 2026, com mais de 60% da demanda ligada a alimentos (Empapel).
+**Direção de arte:** caixa aberta + ícones/detalhes minimalistas; 1 ideia por slide.
+
+**Legenda LinkedIn:** Uma caixa de papelão vai muito além do que os olhos veem. Por trás de cada embalagem há engenharia: a onda do papel define resistência e empilhamento; abas e pontos de resistência garantem a estrutura; a impressão flexográfica permite design multicolor; e a otimização estrutural ajusta tudo isso a cada segmento. Com o setor de papelão ondulado projetado para crescer 1,9% em 2026 (Empapel), especificar a estrutura certa é decisão de negócio — e é isso que a Paraibuna desenvolve há mais de 60 anos. #PapelãoOndulado #Embalagem #Indústria #B2B
+**Legenda Instagram:** Uma caixa tem mais engenharia do que você imagina. 📦 Estrutura ondulada, abas, pontos de resistência e impressão flexográfica — cada detalhe pensado para proteger. Isso é engenharia, não commodity. #ParaibunaEmbalagens #PapelãoOndulado #SoluçõesEmProteção
+
+---
+
+### Post 5 · 13/01 (quarta) — Pessoas
+**Canais:** Instagram
+**Objetivo:** Mostrar "respeite a vida" como rotina concreta (não cartaz) e sinalizar confiabilidade operacional ao cliente.
+
+**Desenvolvimento — Carrossel de 4 slides (foto real do chão de fábrica):**
+- Slide 1 (capa): "Segurança não é cartaz na parede."
+- Slide 2: foto da checagem pré-turno + "Antes de cada turno: checagem."
+- Slide 3: foto de EPI + "EPI não é opcional."
+- Slide 4 (fecho): "Equipamento parado por segurança é produção preservada."
+
+**Dado + fonte:** valor "Respeite a vida" (Paraibuna) — foco na prática, sem número frágil.
+**Direção de arte:** fotos reais da operação; nada de banco de imagem.
+
+**Legenda LinkedIn:** Segurança do trabalho não aparece no produto final, mas está em cada turno: procedimentos, EPIs e checagens antes de a produção começar. Equipamento parado por segurança é produção preservada, não perdida. Na Paraibuna, "respeitar a vida" é rotina — e operação segura também é o que sustenta a entrega de quem depende da gente. #SegurançaDoTrabalho #Indústria #Pessoas
+**Legenda Instagram:** Segurança aqui não é cartaz na parede — é rotina. 🦺 Antes de cada turno: procedimento, EPI e checagem, para todo mundo voltar bem pra casa. #ParaibunaEmbalagens #SegurançaDoTrabalho #CulturaDeSegurança
+
+---
+
+### Post 6 · 15/01 (sexta) — Produto/Processos (Sacos 1/2)
+**Canais:** Instagram + LinkedIn
+**Objetivo:** Reposicionar o saco/sacola de papel como mídia de marca reciclável e base para personalização; atrair varejo e food service.
+
+**Desenvolvimento — Carrossel de 4 slides (transformação visual):**
+- Slide 1 (capa): sacola kraft lisa — "Sua marca começa aqui."
+- Slide 2: a mesma com etiqueta — "Etiqueta."
+- Slide 3: com carimbo e arte — "Carimbo. Arte."
+- Slide 4 (fecho): várias sacolas personalizadas — "Base reciclável. Identidade por sua conta."
+
+**Dado + fonte:** 100% reciclável; pureza e resistência controladas (Paraibuna). ⚠️ **Ver "Decisões pendentes": checar o claim de FSC nos sacos antes de publicar.**
+**Direção de arte:** produto real; transformação lisa → personalizada ao longo dos slides.
+
+**Legenda LinkedIn:** A sacola de papel sai da loja e vira mídia: anda pela cidade com a sua marca. Os sacos e sacolas da Paraibuna partem de papel reciclado, com resistência e pureza controladas — base para personalização com etiqueta, carimbo ou impressão. Para o varejo e o food service, é embalagem que protege, é sustentável e ainda comunica. #Embalagem #Sacolas #Varejo
+**Legenda Instagram:** Sua marca na mão do cliente, andando pela cidade. 🛍️ Os sacos de papel da Paraibuna são a base reciclável; a identidade fica por sua conta — etiqueta, carimbo, arte. #ParaibunaEmbalagens #SacosEsacolas #EmbalagemDePapel
+
+---
+
+## SEMANA 3 — 18, 20 e 22/01
+
+### Post 7 · 18/01 (segunda) — Institucional
+**Canais:** LinkedIn + Instagram
+**Objetivo:** Fixar o posicionamento central (soluções em proteção) com dado e diferenciar "vender caixa" de "entregar solução".
+
+**Desenvolvimento — Carrossel de 5 slides:**
+- Slide 1 (capa): "Ninguém compra uma caixa."
+- Slide 2: "Compra a garantia de que o produto chega inteiro."
+- Slide 3: caixa aberta com 5 ícones — proteger, empilhar, transportar, armazenar, apresentar (1 palavra cada)
+- Slide 4: número "76% das compras se decidem no PDV" (função apresentar)
+- Slide 5 (fecho): "Soluções em proteção. Há mais de 60 anos."
+
+**Dado + fonte:** 76% no PDV (Popai/Ibope); setor de papelão ondulado +1,9% em 2026 e >60% da demanda ligada a alimentos (Empapel).
+**Direção de arte:** caixa aberta + ícones minimalistas; 1 ideia por slide.
+
+**Legenda LinkedIn:** Ninguém compra uma caixa — compra a garantia de que o produto chega inteiro e se destaca. Uma embalagem industrial cumpre cinco funções ao mesmo tempo: proteger, empilhar, transportar, armazenar e apresentar. Cada uma muda a engenharia: tipo de papel, gramatura, onda, acabamento. Tanto que 76% das decisões de compra se dão no PDV (Popai/Ibope), onde a apresentação pesa. Com o setor projetado para crescer 1,9% em 2026 (Empapel) e mais de 60% da demanda ligada a alimentos, especificar a estrutura certa é decisão de negócio. Há mais de 60 anos a Paraibuna desenvolve essa engenharia. #Embalagem #PapelãoOndulado #Indústria #B2B
+**Legenda Instagram:** Ninguém compra uma caixa. Compra a garantia de que o produto chega inteiro. 📦 Proteger, empilhar, transportar, armazenar e apresentar: cada função muda a estrutura. Isso é engenharia, não commodity. #ParaibunaEmbalagens #PapelãoOndulado #SoluçõesEmProteção
+
+---
+
+### Post 8 · 20/01 (quarta) — Pessoas (PCD)  🆕 preenchido
+**Canais:** LinkedIn + Instagram
+**Objetivo:** Cumprir o pedido de 1 post de PCD/mês na voz real da empresa; reforçar inclusão como prática contínua (programa permanente), não efeméride.
+
+**Desenvolvimento — Carrossel de 4 slides (fotos reais do ambiente, sem estereótipo):**
+- Slide 1 (capa): "Inclusão não é data no calendário. É vaga aberta o ano todo."
+- Slide 2: "A Paraibuna mantém um programa permanente de oportunidades para profissionais com deficiência."
+- Slide 3: "Unidades de Juiz de Fora (MG) e Sapucaia (RJ). Currículos abertos o ano inteiro."
+- Slide 4 (fecho): "A inclusão transforma. Cadastre seu currículo." + CTA
+
+**Dado + fonte:** programa permanente de vagas para PCD, unidades JF e Sapucaia (Paraibuna). Sem número frágil — se o RH tiver % ou nº de contratados, vira o dado herói do post.
+**Direção de arte:** fotos reais do time no dia a dia; evitar banco de imagem e clichê.
+
+**Legenda LinkedIn:** Inclusão de verdade não cabe só numa data comemorativa. A Paraibuna mantém um programa permanente de oportunidades para profissionais com deficiência, nas unidades de Juiz de Fora (MG) e Sapucaia (RJ), com currículos abertos o ano inteiro. Porque incluir não é preencher cota: é receber bem, dar condições e abrir caminho de carreira. #Inclusão #PCD #DiversidadeEInclusão #ParaibunaEmbalagens
+**Legenda Instagram:** Inclusão não é data no calendário — é vaga aberta o ano todo. 💚 Nosso programa para profissionais com deficiência tem currículos abertos o ano inteiro, em JF e Sapucaia. Cadastre o seu (link na bio). #ParaibunaEmbalagens #Inclusão #VagasInclusivas
+
+---
+
+### Post 9 · 22/01 (sexta) — Produto/Processos (WTL 2/2)  🆕 preenchido
+**Canais:** Instagram + LinkedIn
+**Objetivo:** Explicar tecnicamente o WTL (duplex) — ângulo "o que é / como funciona", diferente do post de 08/01 (que foi desempenho no PDV).
+
+**Desenvolvimento — Carrossel de 5 slides:**
+- Slide 1 (capa): "Como um papel protege e imprime ao mesmo tempo?"
+- Slide 2: "O que é: WTL (White Top Liner) é um papel duplex — uma face branca, uma parda."
+- Slide 3: "Como funciona: a face branca combina celulose branqueada e aparas brancas, com tratamento que garante resistência e uniformidade."
+- Slide 4: "Por que importa: resistência mesmo em baixa gramatura + impressão de alta qualidade."
+- Slide 5 (fecho): "Para quem precisa conciliar proteção e apresentação." + "Fale com nosso time."
+
+**Dado + fonte:** composição e estrutura do WTL (Paraibuna).
+**Direção de arte:** split branco/kraft; corte/camadas do duplex; pouco texto.
+
+**Legenda LinkedIn:** O WTL resolve dois problemas de uma vez: resistência e apresentação. É um papel duplex — a face branca combina celulose branqueada e aparas brancas, com tratamento para resistência e uniformidade; a estrutura entrega desempenho mesmo em baixas gramaturas; e a superfície recebe impressão de alta qualidade. Por isso é a escolha de quem não quer decidir entre proteger e destacar o produto. Quer saber se o WTL se aplica à sua embalagem? Fale com nosso time. #WTL #WhiteTopLiner #PapelParaEmbalagem #PapelãoOndulado
+**Legenda Instagram:** Branco por fora, força por dentro. 🤍 O WTL é um papel duplex: face branca para impressão de alta qualidade + resistência mesmo em baixa gramatura. Proteger e destacar, sem escolher. #ParaibunaEmbalagens #WTL #Embalagens
+
+---
+
+## SEMANA 4 — 25, 27 e 29/01
+
+### Post 10 · 25/01 (segunda) — Institucional  🆕 preenchido
+**Canais:** LinkedIn + Instagram
+**Objetivo:** Posicionar a Paraibuna no segmento de alimentos/hortifrúti, mostrando que a embalagem certa reduz perdas na cadeia.
+
+**Desenvolvimento — Carrossel de 5 slides:**
+- Slide 1 (capa): "Do campo ao ponto de venda, a embalagem também é qualidade."
+- Slide 2: número "13,3% dos alimentos se perdem entre a colheita e o varejo" (fonte: FAO)
+- Slide 3: "Recebimento · seleção · transporte · manuseio — cada etapa exige cuidado."
+- Slide 4: "Resistência ao peso, ventilação adequada e formato para empilhar."
+- Slide 5 (fecho): "Embalagem certa é menos perda. Soluções Paraibuna para o hortifrúti."
+
+**Dado + fonte:** FAO — 13,3% dos alimentos perdidos entre colheita e varejo; Empapel — mais de 60% da demanda de papelão ondulado ligada a alimentos.
+**Direção de arte:** o número (13,3%) como herói; ícones de etapas; paleta fresca.
+
+**Legenda LinkedIn:** A qualidade de um hortifrúti não termina no cultivo. Entre a colheita e o varejo, 13,3% dos alimentos se perdem (FAO) — e boa parte dessa perda passa por recebimento, transporte e manuseio. A embalagem certa reduz esse risco: resistência compatível com o peso, ventilação adequada ao tipo de alimento e formato que facilita empilhamento e movimentação. Com mais de 60% da demanda de papelão ondulado ligada a alimentos (Empapel), especificar bem é proteger produto e margem. A Paraibuna desenvolve essas soluções do campo à comercialização. #Hortifrúti #Embalagem #PapelãoOndulado #Alimentos
+**Legenda Instagram:** Do campo ao mercado, a embalagem também é qualidade. 🥬 13,3% dos alimentos se perdem no caminho (FAO). Resistência, ventilação e formato certo reduzem essa perda. #ParaibunaEmbalagens #Hortifrúti #EmbalagemDePapel
+
+---
+
+### Post 11 · 27/01 (quarta) — Pessoas (Dia Internacional da Educação)
+**Canais:** Instagram (principal) + LinkedIn
+**Objetivo:** Associar a marca a desenvolvimento de pessoas (Dia Internacional da Educação, 24/01) — reputação e valor "valorize as pessoas".
+
+**Desenvolvimento — Carrossel de 4 slides (fotos reais de treinamento):**
+- Slide 1 (capa): "Dia Internacional da Educação."
+- Slide 2: "Numa indústria de 60 anos, conhecimento se constrói na prática."
+- Slide 3: foto de treinamento/operação + "Treinamento. Responsabilidade. Crescimento."
+- Slide 4 (fecho): "Valorizar pessoas é investir em quem faz."
+
+**Dado + fonte:** +60 anos; +1.000 empregos diretos (Paraibuna). ⚠️ Confirmar com o RH se há projeto de bolsa de estudos / trilha de formação — vira o dado concreto que tira o post do genérico.
+**Direção de arte:** fotos reais; evitar frase de mural.
+**Obs. de data:** o Dia Internacional da Educação é 24/01 (domingo em 2027); o post vai na quarta (27) por ser dia de Pessoas. Se quiser exatamente no dia, dá para subir para 24 (fim de semana) ou abrir exceção na segunda 25.
+
+**Legenda LinkedIn:** No Dia Internacional da Educação, um lembrete simples: numa indústria de mais de 60 anos, continuidade se constrói formando gente. Conhecimento técnico de papel e embalagem se acumula na prática — treinamento, novas responsabilidades e desenvolvimento interno. É isso que sustenta a capacidade técnica da operação ao longo do tempo. Valorizar pessoas é investir em quem faz. #Educação #DesenvolvimentoDePessoas #Indústria
+**Legenda Instagram:** Dia Internacional da Educação. 📚 Numa indústria de 60 anos, conhecimento se constrói todo dia — treinamento, prática e oportunidade de crescer. Valorizar pessoas começa aí. #ParaibunaEmbalagens #Educação #Pessoas
+
+---
+
+### Post 12 · 29/01 (sexta) — Produto/Processos (Sacos 2/2)
+**Canais:** Instagram + LinkedIn
+**Objetivo:** Mostrar a origem reciclada do saco (processo) e posicionar o papel como alternativa ao plástico sem perder desempenho.
+
+**Desenvolvimento — Carrossel de 4 slides (linha de processo ilustrada):**
+- Slide 1 (capa): "Você usa todo dia. De onde vem?"
+- Slide 2: linha do processo — apara → papel → saco (1 palavra por etapa)
+- Slide 3: "Fibra 100% reciclada. Pureza e resistência controladas."
+- Slide 4 (fecho): "Reciclável de novo no fim. Da apara ao produto final." + selo reciclável
+
+**Dado + fonte:** fibra 100% reciclada, reciclável (Paraibuna).
+**Direção de arte:** linha de processo ilustrada; pouco texto.
+
+**Legenda LinkedIn:** O saco de papel que chega à sua operação começou como apara reciclada. Na Paraibuna, ele é feito de fibra 100% reciclada, com pureza e resistência controladas para aguentar o uso real sem perder a apresentação — e volta ao ciclo no fim da vida. Num momento em que marcas buscam alternativas ao plástico sem abrir mão de desempenho, o papel resolve os dois lados. Da fibra reciclada ao produto final. #EmbalagemDePapel #Sustentabilidade #Sacos #EconomiaCircular
+**Legenda Instagram:** Você usa todo dia e talvez nunca tenha reparado de onde vem. 📦 O saco de papel da Paraibuna nasce de fibra 100% reciclada — resistência e pureza controladas, e reciclável de novo no fim. Da apara ao produto final. #ParaibunaEmbalagens #SacosEsacolas #PapelReciclado
+
+---
+
+## Decisões pendentes (suas)
+
+1. **FSC nos sacos (15/01):** o site de vocês diz que a linha de sacos de papel é "produto não certificado FSC®". O rascunho afirmava FSC. Tirei a menção de FSC da legenda de 15/01 — **confirme com a produção**: se de fato não há certificação nesse produto, não volte a afirmar; se houver, me avise que eu recoloco.
+2. **PCD (20/01):** não existe post de PCD na linha real de vocês, mas você pediu 1/mês. Mantive. Se PCD não faz parte do plano, troco 20/01 por uma trajetória de colaborador (como o seu post de 23/12).
+3. **Pessoa real (06, 13, 20, 27):** os posts de Pessoas pedem fotos e nomes reais do time. Sem isso, viram card genérico — a força desses posts está em serem pessoas de verdade.
+4. **Validar os dados de terceiros antes de publicar:** 76% PDV (Popai/Ibope), 13,3% FAO, setor +1,9% e >60% alimentos (Empapel), 6º reciclador (Empapel/Ibá). São dados que envelhecem; confirme a fonte/ano atual antes de subir, sobretudo os de mercado.
+5. **01/01:** fora da grade (feriado). Se quiserem, faço um card leve de virada de ano.
